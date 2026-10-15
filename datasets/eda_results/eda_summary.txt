@@ -1,0 +1,23 @@
+SDNET2018 Exploratory Data Analysis Summary
+=============================================
+Total valid images: 56092
+Cracked images: 8484 (15.13%)
+Uncracked images: 47608 (84.87%)
+Unreadable/corrupted images: 0
+Duplicate images by grayscale pixel hash: 13
+Average file size: 9.24 KB
+Minimum file size: 1.78 KB
+Maximum file size: 21.91 KB
+Average grayscale brightness: 162.56/255
+
+Images by surface:
+Bridge Deck: 13620
+Pavement: 24334
+Wall: 18138
+
+Images by surface and class:
+Bridge Deck: Cracked=2025, Uncracked=11595
+Pavement: Cracked=2608, Uncracked=21726
+Wall: Cracked=3851, Uncracked=14287
+
+Runtime: 345.8 seconds
