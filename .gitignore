@@ -12,3 +12,53 @@ uploads/
 *.log
 
 datasets/SDNET2018/
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Raw datasets and generated outputs
+datasets/CFD/
+datasets/RDD2022/
+datasets/prepared/
+backend/model_output/
+runs/
+uploads/
+
+# Local backups and temporary files
+M4_*_Backup*/
+M4_Pre*/
+*.bak
+*.backup*
+*.tmp
+*.log
+*.zip
+*.db
+*.sqlite3
+
+# Local editor settings
+.vscode/
+
+# Never publish local password reset utility
+backend/reset_admin_password.py
+
+# Timestamped backup copies (case variants)
+*BACKUP*
+*backup*
+
+# Additional backup naming patterns
+*.bak_*
+*.before_*
+*.bak

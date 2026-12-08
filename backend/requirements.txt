@@ -10,3 +10,4 @@ pydantic[email]
 pydantic-settings
 opencv-python-headless
 numpy
+ultralytics==8.4.182
